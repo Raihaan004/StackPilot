@@ -13,7 +13,7 @@ export async function runAutomation(targetPath: string) {
 
     // 2. Install Dependencies
     spinner.start("Installing dependencies (this may take a minute)...");
-    await execa("npm", ["install"], { cwd: targetPath });
+    await execa("npm", ["install", "--legacy-peer-deps"], { cwd: targetPath, shell: true });
     spinner.succeed(chalk.green("Dependencies installed."));
 
     // 3. Initial Commit

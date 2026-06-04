@@ -4,7 +4,7 @@
   "description": "Production-grade AI SaaS starter generator",
   "main": "dist/index.js",
   "bin": {
-    "create-stackpilot": "./dist/index.js"
+    "create-stackpilot": "dist/index.js"
   },
   "scripts": {
     "dev": "tsx watch src/index.ts",
